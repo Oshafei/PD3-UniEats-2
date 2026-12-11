@@ -1,0 +1,3806 @@
+:root {
+    
+position: relative;
+width: 402px;
+height: 874px;
+
+background: #FFFAF2;}
+
+#home-page{
+    /* iPhone 16 & 17 Pro - 1 */
+
+position: relative;
+width: 402px;
+height: 874px;
+
+background: #FFFAF2;
+
+
+/* Rectangle 6 */
+
+position: absolute;
+width: 132px;
+height: 48px;
+left: 8px;
+top: 387px;
+
+background: #DDE8CD;
+border-radius: 19.8995px;
+
+
+/* Cuisines */
+
+position: absolute;
+width: 87px;
+height: 25px;
+left: 26px;
+top: 401px;
+
+font-family: 'Roboto Mono';
+font-style: normal;
+font-weight: 700;
+font-size: 18px;
+line-height: 140%;
+/* or 25px */
+
+color: #000000;
+
+
+
+/* Delivery location */
+
+position: absolute;
+width: 294px;
+height: 70px;
+left: 8px;
+top: 136px;
+
+
+
+/* Select Field
+
+Keywords: dropdown
+*/
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 8px;
+
+position: absolute;
+width: 294px;
+height: 70px;
+left: 0px;
+top: 0px;
+
+
+
+/* Label */
+
+width: 294px;
+height: 22px;
+
+/* Body Base */
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 140%;
+/* or 22px */
+
+color: #1E1E1E;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Description */
+
+display: none;
+width: 240px;
+height: 22px;
+
+/* Body Base */
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 140%;
+/* or 22px */
+
+color: #757575;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Select */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 12px 12px 12px 16px;
+gap: 8px;
+isolation: isolate;
+
+width: 294px;
+min-width: 120px;
+height: 40px;
+
+background: #FFFFFF;
+border: 1px solid #D9D9D9;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Value */
+
+width: 242px;
+height: 16px;
+
+/* Single Line/Body Base
+
+Used for any text element where you need 100% line height. For example, an input field, a label.
+*/
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 100%;
+/* identical to box height, or 16px */
+
+color: #1E1E1E;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 1;
+z-index: 0;
+
+
+/* Chevron down */
+
+width: 16px;
+height: 16px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+z-index: 1;
+
+
+/* Icon */
+
+position: absolute;
+left: 25%;
+right: 25%;
+top: 37.5%;
+bottom: 37.5%;
+
+border: 1.6px solid #1E1E1E;
+
+
+/* Options */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 8px;
+gap: 8px;
+
+position: absolute;
+display: none;
+width: 105px;
+height: 158px;
+left: 8px;
+top: 8px;
+
+background: #FFFFFF;
+border: 1px solid #D9D9D9;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+z-index: 2;
+
+
+/* Delivery location · Interactive dropdown */
+
+position: absolute;
+width: 1424px;
+height: 424px;
+left: 1646px;
+top: 1463px;
+
+border-radius: 5px;
+
+
+/* State=Closed, Location=None */
+
+position: absolute;
+width: 294px;
+height: 70px;
+left: 24px;
+top: 40px;
+
+
+
+/* Select Field
+
+Keywords: dropdown
+*/
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 8px;
+
+position: absolute;
+width: 294px;
+height: 70px;
+left: 0px;
+top: 0px;
+
+
+
+/* Label */
+
+width: 294px;
+height: 22px;
+
+/* Body Base */
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 140%;
+/* or 22px */
+
+color: #1E1E1E;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Description */
+
+display: none;
+width: 240px;
+height: 22px;
+
+/* Body Base */
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 140%;
+/* or 22px */
+
+color: #757575;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Select */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 12px 12px 12px 16px;
+gap: 8px;
+isolation: isolate;
+
+width: 294px;
+min-width: 120px;
+height: 40px;
+
+background: #FFFFFF;
+border: 1px solid #D9D9D9;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Value */
+
+width: 242px;
+height: 16px;
+
+/* Single Line/Body Base
+
+Used for any text element where you need 100% line height. For example, an input field, a label.
+*/
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 100%;
+/* identical to box height, or 16px */
+
+color: #1E1E1E;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 1;
+z-index: 0;
+
+
+/* Chevron down */
+
+width: 16px;
+height: 16px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+z-index: 1;
+
+
+/* Icon */
+
+position: absolute;
+left: 25%;
+right: 25%;
+top: 37.5%;
+bottom: 37.5%;
+
+border: 1.6px solid #1E1E1E;
+
+
+/* Options */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 8px;
+gap: 8px;
+
+position: absolute;
+display: none;
+width: 105px;
+height: 158px;
+left: 8px;
+top: 8px;
+
+background: #FFFFFF;
+border: 1px solid #D9D9D9;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+z-index: 2;
+
+
+/* State=Closed, Location=Main Library */
+
+position: absolute;
+width: 294px;
+height: 70px;
+left: 374px;
+top: 40px;
+
+
+
+/* Select Field
+
+Keywords: dropdown
+*/
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 8px;
+
+position: absolute;
+width: 294px;
+height: 70px;
+left: 0px;
+top: 0px;
+
+
+
+/* Label */
+
+width: 294px;
+height: 22px;
+
+/* Body Base */
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 140%;
+/* or 22px */
+
+color: #1E1E1E;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Description */
+
+display: none;
+width: 240px;
+height: 22px;
+
+/* Body Base */
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 140%;
+/* or 22px */
+
+color: #757575;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Select */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 12px 12px 12px 16px;
+gap: 8px;
+isolation: isolate;
+
+width: 294px;
+min-width: 120px;
+height: 40px;
+
+background: #FFFFFF;
+border: 1px solid #D9D9D9;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Value */
+
+width: 242px;
+height: 16px;
+
+/* Single Line/Body Base
+
+Used for any text element where you need 100% line height. For example, an input field, a label.
+*/
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 100%;
+/* identical to box height, or 16px */
+
+color: #1E1E1E;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 1;
+z-index: 0;
+
+
+/* Chevron down */
+
+width: 16px;
+height: 16px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+z-index: 1;
+
+
+/* Icon */
+
+position: absolute;
+left: 25%;
+right: 25%;
+top: 37.5%;
+bottom: 37.5%;
+
+border: 1.6px solid #1E1E1E;
+
+
+/* Options */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 8px;
+gap: 8px;
+
+position: absolute;
+display: none;
+width: 105px;
+height: 158px;
+left: 8px;
+top: 8px;
+
+background: #FFFFFF;
+border: 1px solid #D9D9D9;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+z-index: 2;
+
+
+/* State=Closed, Location=Student Union */
+
+position: absolute;
+width: 294px;
+height: 70px;
+left: 724px;
+top: 40px;
+
+
+
+/* Select Field
+
+Keywords: dropdown
+*/
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 8px;
+
+position: absolute;
+width: 294px;
+height: 70px;
+left: 0px;
+top: 0px;
+
+
+
+/* Label */
+
+width: 294px;
+height: 22px;
+
+/* Body Base */
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 140%;
+/* or 22px */
+
+color: #1E1E1E;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Description */
+
+display: none;
+width: 240px;
+height: 22px;
+
+/* Body Base */
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 140%;
+/* or 22px */
+
+color: #757575;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Select */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 12px 12px 12px 16px;
+gap: 8px;
+isolation: isolate;
+
+width: 294px;
+min-width: 120px;
+height: 40px;
+
+background: #FFFFFF;
+border: 1px solid #D9D9D9;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Value */
+
+width: 242px;
+height: 16px;
+
+/* Single Line/Body Base
+
+Used for any text element where you need 100% line height. For example, an input field, a label.
+*/
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 100%;
+/* identical to box height, or 16px */
+
+color: #1E1E1E;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 1;
+z-index: 0;
+
+
+/* Chevron down */
+
+width: 16px;
+height: 16px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+z-index: 1;
+
+
+/* Icon */
+
+position: absolute;
+left: 25%;
+right: 25%;
+top: 37.5%;
+bottom: 37.5%;
+
+border: 1.6px solid #1E1E1E;
+
+
+/* Options */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 8px;
+gap: 8px;
+
+position: absolute;
+display: none;
+width: 105px;
+height: 158px;
+left: 8px;
+top: 8px;
+
+background: #FFFFFF;
+border: 1px solid #D9D9D9;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+z-index: 2;
+
+
+/* State=Closed, Location=Residence Hall */
+
+position: absolute;
+width: 294px;
+height: 70px;
+left: 1074px;
+top: 40px;
+
+
+
+/* Select Field
+
+Keywords: dropdown
+*/
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 8px;
+
+position: absolute;
+width: 294px;
+height: 70px;
+left: 0px;
+top: 0px;
+
+
+
+/* Label */
+
+width: 294px;
+height: 22px;
+
+/* Body Base */
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 140%;
+/* or 22px */
+
+color: #1E1E1E;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Description */
+
+display: none;
+width: 240px;
+height: 22px;
+
+/* Body Base */
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 140%;
+/* or 22px */
+
+color: #757575;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Select */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 12px 12px 12px 16px;
+gap: 8px;
+isolation: isolate;
+
+width: 294px;
+min-width: 120px;
+height: 40px;
+
+background: #FFFFFF;
+border: 1px solid #D9D9D9;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Value */
+
+width: 242px;
+height: 16px;
+
+/* Single Line/Body Base
+
+Used for any text element where you need 100% line height. For example, an input field, a label.
+*/
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 100%;
+/* identical to box height, or 16px */
+
+color: #1E1E1E;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 1;
+z-index: 0;
+
+
+/* Chevron down */
+
+width: 16px;
+height: 16px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+z-index: 1;
+
+
+/* Icon */
+
+position: absolute;
+left: 25%;
+right: 25%;
+top: 37.5%;
+bottom: 37.5%;
+
+border: 1.6px solid #1E1E1E;
+
+
+/* Options */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 8px;
+gap: 8px;
+
+position: absolute;
+display: none;
+width: 105px;
+height: 158px;
+left: 8px;
+top: 8px;
+
+background: #FFFFFF;
+border: 1px solid #D9D9D9;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+z-index: 2;
+
+
+/* State=Open, Location=None */
+
+position: absolute;
+width: 294px;
+height: 226px;
+left: 24px;
+top: 166px;
+
+
+
+/* Select Field
+
+Keywords: dropdown
+*/
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 8px;
+
+position: absolute;
+width: 294px;
+height: 70px;
+left: 0px;
+top: 0px;
+
+
+
+/* Label */
+
+width: 294px;
+height: 22px;
+
+/* Body Base */
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 140%;
+/* or 22px */
+
+color: #1E1E1E;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Description */
+
+display: none;
+width: 240px;
+height: 22px;
+
+/* Body Base */
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 140%;
+/* or 22px */
+
+color: #757575;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Select */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 12px 12px 12px 16px;
+gap: 8px;
+isolation: isolate;
+
+width: 294px;
+min-width: 120px;
+height: 40px;
+
+background: #FFFFFF;
+border: 1px solid #D9D9D9;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Value */
+
+width: 242px;
+height: 16px;
+
+/* Single Line/Body Base
+
+Used for any text element where you need 100% line height. For example, an input field, a label.
+*/
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 100%;
+/* identical to box height, or 16px */
+
+color: #1E1E1E;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 1;
+z-index: 0;
+
+
+/* Chevron down */
+
+width: 16px;
+height: 16px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+z-index: 1;
+
+
+/* Icon */
+
+position: absolute;
+left: 25%;
+right: 25%;
+top: 37.5%;
+bottom: 37.5%;
+
+border: 1.6px solid #1E1E1E;
+
+
+/* Options */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 8px;
+gap: 8px;
+
+position: absolute;
+display: none;
+width: 105px;
+height: 158px;
+left: 8px;
+top: 8px;
+
+background: #FFFFFF;
+border: 1px solid #D9D9D9;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+z-index: 2;
+
+
+/* Location options */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 8px 0px;
+
+position: absolute;
+width: 294px;
+height: 148px;
+left: 0px;
+top: 78px;
+
+background: #FFFFFF;
+border: 1px solid #D9D9D9;
+border-radius: 8px;
+
+
+/* Main Library */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px 16px;
+
+width: 126px;
+height: 44px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Main Library */
+
+width: 94px;
+height: 22px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 22px;
+/* identical to box height, or 138% */
+
+color: #1E1E1E;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Student Union */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px 16px;
+
+width: 141px;
+height: 44px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Student Union */
+
+width: 109px;
+height: 22px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 22px;
+/* identical to box height, or 138% */
+
+color: #1E1E1E;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Residence Hall */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px 16px;
+
+width: 144px;
+height: 44px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Residence Hall */
+
+width: 112px;
+height: 22px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 22px;
+/* identical to box height, or 138% */
+
+color: #1E1E1E;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* State=Open, Location=Main Library */
+
+position: absolute;
+width: 294px;
+height: 226px;
+left: 374px;
+top: 166px;
+
+
+
+/* Select Field
+
+Keywords: dropdown
+*/
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 8px;
+
+position: absolute;
+width: 294px;
+height: 70px;
+left: 0px;
+top: 0px;
+
+
+
+/* Label */
+
+width: 294px;
+height: 22px;
+
+/* Body Base */
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 140%;
+/* or 22px */
+
+color: #1E1E1E;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Description */
+
+display: none;
+width: 240px;
+height: 22px;
+
+/* Body Base */
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 140%;
+/* or 22px */
+
+color: #757575;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Select */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 12px 12px 12px 16px;
+gap: 8px;
+isolation: isolate;
+
+width: 294px;
+min-width: 120px;
+height: 40px;
+
+background: #FFFFFF;
+border: 1px solid #D9D9D9;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Value */
+
+width: 242px;
+height: 16px;
+
+/* Single Line/Body Base
+
+Used for any text element where you need 100% line height. For example, an input field, a label.
+*/
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 100%;
+/* identical to box height, or 16px */
+
+color: #1E1E1E;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 1;
+z-index: 0;
+
+
+/* Chevron down */
+
+width: 16px;
+height: 16px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+z-index: 1;
+
+
+/* Icon */
+
+position: absolute;
+left: 25%;
+right: 25%;
+top: 37.5%;
+bottom: 37.5%;
+
+border: 1.6px solid #1E1E1E;
+
+
+/* Options */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 8px;
+gap: 8px;
+
+position: absolute;
+display: none;
+width: 105px;
+height: 158px;
+left: 8px;
+top: 8px;
+
+background: #FFFFFF;
+border: 1px solid #D9D9D9;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+z-index: 2;
+
+
+/* Location options */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 8px 0px;
+
+position: absolute;
+width: 294px;
+height: 148px;
+left: 0px;
+top: 78px;
+
+background: #FFFFFF;
+border: 1px solid #D9D9D9;
+border-radius: 8px;
+
+
+/* Main Library */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px 16px;
+
+width: 126px;
+height: 44px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Main Library */
+
+width: 94px;
+height: 22px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 22px;
+/* identical to box height, or 138% */
+
+color: #1E1E1E;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Student Union */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px 16px;
+
+width: 141px;
+height: 44px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Student Union */
+
+width: 109px;
+height: 22px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 22px;
+/* identical to box height, or 138% */
+
+color: #1E1E1E;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Residence Hall */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px 16px;
+
+width: 144px;
+height: 44px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Residence Hall */
+
+width: 112px;
+height: 22px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 22px;
+/* identical to box height, or 138% */
+
+color: #1E1E1E;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* State=Open, Location=Student Union */
+
+position: absolute;
+width: 294px;
+height: 226px;
+left: 724px;
+top: 166px;
+
+
+
+/* Select Field
+
+Keywords: dropdown
+*/
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 8px;
+
+position: absolute;
+width: 294px;
+height: 70px;
+left: 0px;
+top: 0px;
+
+
+
+/* Label */
+
+width: 294px;
+height: 22px;
+
+/* Body Base */
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 140%;
+/* or 22px */
+
+color: #1E1E1E;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Description */
+
+display: none;
+width: 240px;
+height: 22px;
+
+/* Body Base */
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 140%;
+/* or 22px */
+
+color: #757575;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Select */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 12px 12px 12px 16px;
+gap: 8px;
+isolation: isolate;
+
+width: 294px;
+min-width: 120px;
+height: 40px;
+
+background: #FFFFFF;
+border: 1px solid #D9D9D9;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Value */
+
+width: 242px;
+height: 16px;
+
+/* Single Line/Body Base
+
+Used for any text element where you need 100% line height. For example, an input field, a label.
+*/
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 100%;
+/* identical to box height, or 16px */
+
+color: #1E1E1E;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 1;
+z-index: 0;
+
+
+/* Chevron down */
+
+width: 16px;
+height: 16px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+z-index: 1;
+
+
+/* Icon */
+
+position: absolute;
+left: 25%;
+right: 25%;
+top: 37.5%;
+bottom: 37.5%;
+
+border: 1.6px solid #1E1E1E;
+
+
+/* Options */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 8px;
+gap: 8px;
+
+position: absolute;
+display: none;
+width: 105px;
+height: 158px;
+left: 8px;
+top: 8px;
+
+background: #FFFFFF;
+border: 1px solid #D9D9D9;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+z-index: 2;
+
+
+/* Location options */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 8px 0px;
+
+position: absolute;
+width: 294px;
+height: 148px;
+left: 0px;
+top: 78px;
+
+background: #FFFFFF;
+border: 1px solid #D9D9D9;
+border-radius: 8px;
+
+
+/* Main Library */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px 16px;
+
+width: 126px;
+height: 44px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Main Library */
+
+width: 94px;
+height: 22px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 22px;
+/* identical to box height, or 138% */
+
+color: #1E1E1E;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Student Union */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px 16px;
+
+width: 141px;
+height: 44px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Student Union */
+
+width: 109px;
+height: 22px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 22px;
+/* identical to box height, or 138% */
+
+color: #1E1E1E;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Residence Hall */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px 16px;
+
+width: 144px;
+height: 44px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Residence Hall */
+
+width: 112px;
+height: 22px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 22px;
+/* identical to box height, or 138% */
+
+color: #1E1E1E;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* State=Open, Location=Residence Hall */
+
+position: absolute;
+width: 294px;
+height: 226px;
+left: 1074px;
+top: 166px;
+
+
+
+/* Select Field
+
+Keywords: dropdown
+*/
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 8px;
+
+position: absolute;
+width: 294px;
+height: 70px;
+left: 0px;
+top: 0px;
+
+
+
+/* Label */
+
+width: 294px;
+height: 22px;
+
+/* Body Base */
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 140%;
+/* or 22px */
+
+color: #1E1E1E;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Description */
+
+display: none;
+width: 240px;
+height: 22px;
+
+/* Body Base */
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 140%;
+/* or 22px */
+
+color: #757575;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Select */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 12px 12px 12px 16px;
+gap: 8px;
+isolation: isolate;
+
+width: 294px;
+min-width: 120px;
+height: 40px;
+
+background: #FFFFFF;
+border: 1px solid #D9D9D9;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Value */
+
+width: 242px;
+height: 16px;
+
+/* Single Line/Body Base
+
+Used for any text element where you need 100% line height. For example, an input field, a label.
+*/
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 100%;
+/* identical to box height, or 16px */
+
+color: #1E1E1E;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 1;
+z-index: 0;
+
+
+/* Chevron down */
+
+width: 16px;
+height: 16px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+z-index: 1;
+
+
+/* Icon */
+
+position: absolute;
+left: 25%;
+right: 25%;
+top: 37.5%;
+bottom: 37.5%;
+
+border: 1.6px solid #1E1E1E;
+
+
+/* Options */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 8px;
+gap: 8px;
+
+position: absolute;
+display: none;
+width: 105px;
+height: 158px;
+left: 8px;
+top: 8px;
+
+background: #FFFFFF;
+border: 1px solid #D9D9D9;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+z-index: 2;
+
+
+/* Location options */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 8px 0px;
+
+position: absolute;
+width: 294px;
+height: 148px;
+left: 0px;
+top: 78px;
+
+background: #FFFFFF;
+border: 1px solid #D9D9D9;
+border-radius: 8px;
+
+
+/* Main Library */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px 16px;
+
+width: 126px;
+height: 44px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Main Library */
+
+width: 94px;
+height: 22px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 22px;
+/* identical to box height, or 138% */
+
+color: #1E1E1E;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Student Union */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px 16px;
+
+width: 141px;
+height: 44px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Student Union */
+
+width: 109px;
+height: 22px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 22px;
+/* identical to box height, or 138% */
+
+color: #1E1E1E;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Residence Hall */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px 16px;
+
+width: 144px;
+height: 44px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Residence Hall */
+
+width: 112px;
+height: 22px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 22px;
+/* identical to box height, or 138% */
+
+color: #1E1E1E;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* User
+
+Keywords: person, account
+*/
+
+position: absolute;
+width: 36px;
+height: 36px;
+left: 338px;
+top: 24px;
+
+
+
+/* Icon */
+
+position: absolute;
+left: 16.67%;
+right: 16.67%;
+top: 12.5%;
+bottom: 12.5%;
+
+border: 1.7561px solid #1E1E1E;
+
+
+/* Rectangle — top-right bite */
+
+position: absolute;
+width: 340px;
+height: 44px;
+left: 0px;
+top: 68px;
+
+background: #F8E4D5;
+
+
+/* Rectangle 2 */
+
+position: absolute;
+width: 340px;
+height: 44px;
+left: 0px;
+top: 68px;
+
+background: #6A473A;
+border-radius: 15.2055px;
+
+
+/* Ellipse */
+
+position: absolute;
+width: 20.66px;
+height: 17.29px;
+left: 303.37px;
+top: 54.64px;
+
+background: #D9D9D9;
+
+
+/* Ellipse */
+
+position: absolute;
+width: 22.54px;
+height: 18.86px;
+left: 315.58px;
+top: 60.14px;
+
+background: #D9D9D9;
+
+
+/* Ellipse */
+
+position: absolute;
+width: 18.78px;
+height: 15.71px;
+left: 328.73px;
+top: 71.93px;
+
+background: #D9D9D9;
+
+
+/* Rectangle 7 */
+
+position: absolute;
+width: 64px;
+height: 36px;
+left: 314px;
+top: 393px;
+
+background: #DDE8CD;
+border-radius: 14.6565px;
+
+
+/* Sliders */
+
+position: absolute;
+width: 22px;
+height: 22.55px;
+left: 335px;
+top: 401px;
+
+
+
+/* Sliders
+
+Keywords: settings, controls
+*/
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+
+
+/* Icon */
+
+position: absolute;
+left: 4.17%;
+right: 4.17%;
+top: 12.5%;
+bottom: 12.5%;
+
+border: 2.2px solid #1E1E1E;
+
+
+/* Search */
+
+position: absolute;
+width: 47px;
+height: 17px;
+left: 24px;
+top: 82px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 17px;
+/* identical to box height */
+
+color: rgba(0, 0, 0, 0.6);
+
+
+
+/* Bite crumbs */
+
+position: absolute;
+width: 30px;
+height: 25px;
+left: 343px;
+top: 60px;
+
+
+
+/* Crumb 1 */
+
+position: absolute;
+width: 3px;
+height: 2px;
+left: 5.19px;
+top: 4px;
+
+background: #F8E4D5;
+transform: rotate(24deg);
+
+
+/* Crumb 2 */
+
+position: absolute;
+width: 4px;
+height: 2.5px;
+left: 16px;
+top: 7.37px;
+
+background: #F8E4D5;
+transform: rotate(-24deg);
+
+
+/* Crumb 3 */
+
+position: absolute;
+width: 2px;
+height: 1.5px;
+left: 20.54px;
+top: 17.5px;
+
+background: #F8E4D5;
+transform: rotate(18deg);
+
+
+/* Crumb 4 */
+
+position: absolute;
+width: 1.5px;
+height: 1.5px;
+left: 12.5px;
+top: 0px;
+
+background: #F8E4D5;
+
+
+/* Crumb 5 */
+
+position: absolute;
+width: 2px;
+height: 1.5px;
+left: 1.5px;
+top: 8px;
+
+background: #F8E4D5;
+transform: rotate(-30deg);
+
+
+/* Rectangle 4 */
+
+position: absolute;
+width: 68px;
+height: 54px;
+left: 306px;
+top: 724px;
+
+background: #F8E4D5;
+border-radius: 11.4286px;
+
+
+/* Credit card
+
+Keywords: purchase, payment, cc
+*/
+
+position: absolute;
+width: 24px;
+height: 24px;
+left: 326px;
+top: 736px;
+
+
+
+/* Icon */
+
+position: absolute;
+left: 4.17%;
+right: 4.17%;
+top: 16.67%;
+bottom: 16.67%;
+
+border: 2px solid #1E1E1E;
+
+
+/* Rectangle 4 */
+
+position: absolute;
+width: 64px;
+height: 48px;
+left: 16px;
+top: 724px;
+
+background: #F6BC8B;
+border-radius: 11.4286px;
+
+
+/* Rectangle 1 */
+
+position: absolute;
+width: 98px;
+height: 40px;
+left: 16px;
+top: 0px;
+
+border-radius: 14.4828px;
+
+
+/* © 2026 UniEats | About Us | Contact Support | Privacy Policy */
+
+position: absolute;
+width: 370px;
+height: 30px;
+left: 8px;
+top: 798px;
+
+font-family: 'Roboto Mono';
+font-style: normal;
+font-weight: 400;
+font-size: 11px;
+line-height: 140%;
+/* or 15px */
+text-align: center;
+
+color: #6A473A;
+
+
+
+/* image 1 */
+
+position: absolute;
+width: 153.64px;
+height: 45.52px;
+left: 16px;
+top: 18px;
+
+background: url bg_removal [Background removed]png;
+
+
+/* Cart button background */
+
+position: absolute;
+width: 64px;
+height: 48px;
+left: 161px;
+top: 724px;
+
+background: #F8E4D5;
+border-radius: 12px;
+
+
+/* Shopping cart */
+
+position: absolute;
+width: 24px;
+height: 24px;
+left: 181px;
+top: 736px;
+
+
+
+/* Rectangle 3 */
+
+position: absolute;
+width: 67.2px;
+height: 51px;
+left: -21px;
+top: -13.8px;
+
+background: #F8E4D5;
+border-radius: 12px;
+
+
+/* Shopping cart */
+
+position: absolute;
+left: 2.5%;
+right: -2.5%;
+top: 0%;
+bottom: 11.63%;
+
+
+
+/* Icon */
+
+position: absolute;
+left: 4.17%;
+right: 4.17%;
+top: 4.17%;
+bottom: 8.33%;
+
+border: 2.1px solid #1E1E1E;
+
+
+/* Home */
+
+position: absolute;
+width: 24px;
+height: 24px;
+left: 36px;
+top: 736px;
+
+
+
+/* Icon */
+
+position: absolute;
+left: 12.5%;
+right: 12.5%;
+top: 8.33%;
+bottom: 8.33%;
+
+border: 2.1px solid #1E1E1E;
+
+
+/* Rectangle 5 */
+
+position: absolute;
+width: 370px;
+height: 115px;
+left: 8px;
+top: 239px;
+
+background: rgba(151, 81, 2, 0.18);
+border-radius: 0px 15.4381px;
+
+
+/* Promocode!!!! */
+
+position: absolute;
+width: 159px;
+height: 32px;
+left: 62px;
+top: 253.52px;
+
+font-family: 'Bagel Fat One';
+font-style: normal;
+font-weight: 400;
+font-size: 23px;
+line-height: 140%;
+/* or 32px */
+
+color: #000000;
+
+transform: rotate(-0.17deg);
+
+
+/* ticket 2 */
+
+position: absolute;
+width: 38.01px;
+height: 38.01px;
+left: 9px;
+top: 243px;
+
+transform: rotate(-41.19deg);
+
+
+/* Vector */
+
+position: absolute;
+left: 19.99%;
+right: -3.32%;
+top: 21.17%;
+bottom: 20.5%;
+
+border: 0.982456px solid #000000;
+transform: rotate(-41.19deg);
+
+
+/* Vector */
+
+position: absolute;
+left: 54.48%;
+right: 45.52%;
+top: 45.86%;
+bottom: 45.81%;
+
+border: 0.982456px solid #000000;
+transform: rotate(-41.19deg);
+
+
+/* Vector */
+
+position: absolute;
+left: 87.41%;
+right: 12.59%;
+top: 83.49%;
+bottom: 8.18%;
+
+border: 0.982456px solid #000000;
+transform: rotate(-41.19deg);
+
+
+/* "Exclusive Student Discounts — Get 20% Off Campus Meals!!" */
+
+position: absolute;
+width: 342px;
+height: 34px;
+left: 22px;
+top: 298px;
+
+font-family: 'Roboto Mono';
+font-style: normal;
+font-weight: 400;
+font-size: 12px;
+line-height: 140%;
+/* or 17px */
+
+color: #000000;
+
+
+
+/* Desserts */
+
+position: absolute;
+width: 88px;
+height: 15px;
+left: 196px;
+top: 556px;
+
+font-family: 'Roboto Mono';
+font-style: normal;
+font-weight: 400;
+font-size: 11px;
+line-height: 140%;
+/* or 15px */
+text-align: center;
+
+color: #000000;
+
+
+
+/* fried_chicken_fries 1 */
+
+position: absolute;
+width: 66px;
+height: 44px;
+left: 18px;
+top: 495px;
+
+background: url(fried_chicken_fries.jpg);
+
+
+/* pepperoni_pizza 1 */
+
+position: absolute;
+width: 66px;
+height: 44px;
+left: 112px;
+top: 495px;
+
+background: url(pepperoni_pizza.jpg);
+
+
+/* strawberry_cheesecake 1 */
+
+position: absolute;
+width: 66px;
+height: 44px;
+left: 206px;
+top: 495px;
+
+background: url(strawberry_cheesecake.jpg);
+
+
+/* mushroom_ranch_burger 1 */
+
+position: absolute;
+width: 66px;
+height: 44px;
+left: 300px;
+top: 495px;
+
+background: url(mushroom_ranch_burger.jpg);
+
+
+/* Fried Chicken */
+
+position: absolute;
+width: 44px;
+height: 15px;
+left: 8px;
+top: 556px;
+
+font-family: 'Roboto Mono';
+font-style: normal;
+font-weight: 400;
+font-size: 11px;
+line-height: 140%;
+/* or 15px */
+text-align: center;
+
+color: #000000;
+
+
+
+/* Pizza */
+
+position: absolute;
+width: 88px;
+height: 15px;
+left: 102px;
+top: 556px;
+
+font-family: 'Roboto Mono';
+font-style: normal;
+font-weight: 400;
+font-size: 11px;
+line-height: 140%;
+/* or 15px */
+text-align: center;
+
+color: #000000;
+
+
+
+/* Burgers */
+
+position: absolute;
+width: 88px;
+height: 15px;
+left: 290px;
+top: 556px;
+
+font-family: 'Roboto Mono';
+font-style: normal;
+font-weight: 400;
+font-size: 11px;
+line-height: 140%;
+/* or 15px */
+text-align: center;
+
+color: #000000;
+
+
+
+/* Omar Waleed - 19002238 */
+
+position: absolute;
+width: 146px;
+height: 15px;
+left: 110px;
+top: 2px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 12px;
+line-height: 15px;
+/* identical to box height */
+
+color: #000000;
+
+
+}
+
+#accountDetails{
+    /* iPhone 16 & 17 Pro - 12 */
+
+position: relative;
+width: 402px;
+height: 874px;
+
+background: #FFFAF2;
+
+
+/* image 1 */
+
+position: absolute;
+width: 223px;
+height: 66px;
+left: 11px;
+top: 85px;
+
+background: urlbg_removal [Background removed]png;
+
+
+/* User
+
+Keywords: person, account
+*/
+
+box-sizing: border-box;
+
+position: absolute;
+width: 59px;
+height: 59px;
+left: 318px;
+top: 92px;
+
+border: 3px solid #000000;
+
+
+/* Icon */
+
+position: absolute;
+left: 16.67%;
+right: 16.67%;
+top: 12.5%;
+bottom: 12.5%;
+
+border: 4px solid #1E1E1E;
+
+
+/* Email */
+
+position: absolute;
+width: 113px;
+height: 25px;
+left: 18px;
+top: 196px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 19px;
+
+color: #000000;
+
+
+
+/* Rectangle 1 */
+
+position: absolute;
+width: 380px;
+height: 43px;
+left: 11px;
+top: 217px;
+
+background: rgba(191, 106, 2, 0.2);
+border-radius: 15px;
+
+
+/* First Name */
+
+position: absolute;
+width: 106px;
+height: 24px;
+left: 18px;
+top: 266px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 19px;
+
+color: #000000;
+
+
+
+/* Rectangle 2 */
+
+position: absolute;
+width: 380px;
+height: 43px;
+left: 11px;
+top: 290px;
+
+background: rgba(191, 106, 2, 0.2);
+border-radius: 15px;
+
+
+/* Last Name */
+
+position: absolute;
+width: 98px;
+height: 18px;
+left: 18px;
+top: 338px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 19px;
+
+color: #000000;
+
+
+
+/* Rectangle 3 */
+
+position: absolute;
+width: 380px;
+height: 43px;
+left: 11px;
+top: 361px;
+
+background: rgba(191, 106, 2, 0.2);
+border-radius: 15px;
+
+
+/* Phone Number */
+
+position: absolute;
+width: 122px;
+height: 17px;
+left: 18px;
+top: 514px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 19px;
+
+color: #000000;
+
+
+
+/* Rectangle 4 */
+
+position: absolute;
+width: 380px;
+height: 43px;
+left: 11px;
+top: 536px;
+
+background: rgba(191, 106, 2, 0.2);
+border-radius: 15px;
+
+
+/* Gender(Optional) */
+
+position: absolute;
+width: 154px;
+height: 19px;
+left: 18px;
+top: 414px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 19px;
+
+color: #000000;
+
+
+
+/* Ellipse 1 */
+
+position: absolute;
+width: 20px;
+height: 20px;
+left: 11px;
+top: 441px;
+
+background: rgba(191, 106, 2, 0.2);
+
+
+/* Male */
+
+position: absolute;
+width: 61px;
+height: 15px;
+left: 36px;
+top: 443px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 17px;
+
+color: #000000;
+
+
+
+/* Ellipse 2 */
+
+position: absolute;
+width: 20px;
+height: 20px;
+left: 11px;
+top: 472px;
+
+background: rgba(191, 106, 2, 0.2);
+
+
+/* Female */
+
+position: absolute;
+width: 56px;
+height: 17px;
+left: 36px;
+top: 475px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 17px;
+/* identical to box height */
+
+color: #000000;
+
+
+
+/* Date Of Birth */
+
+position: absolute;
+width: 213px;
+height: 25px;
+left: 18px;
+top: 581px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 19px;
+
+color: #000000;
+
+
+
+/* Ellipse 3 */
+
+position: absolute;
+width: 40px;
+height: 40px;
+left: 17px;
+top: 152px;
+
+background: #D9D9D9;
+
+
+/* Arrow 1 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 16px;
+height: 0px;
+left: 29px;
+top: 172px;
+
+border: 2px solid #000000;
+transform: rotate(180deg);
+
+
+/* Rectangle 6 */
+
+position: absolute;
+width: 260px;
+height: 49px;
+left: 67px;
+top: 707px;
+
+/* Colors/Red */
+background: #FF383C;
+border-radius: 15px;
+
+
+/* Delete Account */
+
+position: absolute;
+width: 151px;
+height: 30px;
+left: calc(50% - 151px/2 - 0.5px);
+top: 722px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 20px;
+line-height: 24px;
+
+color: #FFFFFF;
+
+
+
+/* Date Picker Field
+
+<p>To be paired with the Calendar component.</p>
+*/
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 8px;
+
+position: absolute;
+width: 380px;
+height: 39px;
+left: 11px;
+top: 609px;
+
+border-radius: 15px;
+
+
+/* Label */
+
+display: none;
+width: 120px;
+height: 22px;
+
+/* Body Base */
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 140%;
+/* or 22px */
+
+color: #1E1E1E;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Description */
+
+display: none;
+width: 240px;
+height: 22px;
+
+/* Body Base */
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 140%;
+/* or 22px */
+
+color: #757575;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Input */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 12px 16px;
+gap: 8px;
+
+width: 380px;
+min-width: 120px;
+height: 40px;
+
+background: #FFFFFF;
+border: 1px solid #D9D9D9;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Value */
+
+width: 324px;
+height: 16px;
+
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 1;
+
+
+/* Calendar */
+
+width: 16px;
+height: 16px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Icon */
+
+position: absolute;
+left: 12.5%;
+right: 12.5%;
+top: 8.33%;
+bottom: 8.33%;
+
+border: 1.6px solid #1E1E1E;
+
+
+/* Mazen Mahmoud - 19008820 */
+
+position: absolute;
+width: 168px;
+height: 15px;
+left: 117px;
+top: 73px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 12px;
+line-height: 15px;
+/* identical to box height */
+
+color: #000000;
+
+/* Ellipse 1 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 20px;
+height: 20px;
+left: 11px;
+top: 412px;
+
+background: rgba(191, 106, 2, 0.2);
+border: 2px solid #000000;
+
+
+/* Check */
+
+position: absolute;
+width: 15px;
+height: 12px;
+left: 13px;
+top: 417px;
+
+
+
+/* Icon */
+
+position: absolute;
+left: 16.67%;
+right: 16.67%;
+top: 25%;
+bottom: 29.17%;
+
+border: 2.5px solid #1E1E1E;
+/* Ellipse 2 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 20px;
+height: 20px;
+left: 11px;
+top: 448px;
+
+background: rgba(191, 106, 2, 0.2);
+border: 2px solid #000000;
+
+
+}
+
+#TrackOrder{
+    /* iPhone 16 & 17 Pro - 11 */
+
+position: relative;
+width: 402px;
+height: 874px;
+
+background: #FFFAF2;
+
+
+/* Check circle */
+
+position: absolute;
+width: 48px;
+height: 48px;
+left: 177px;
+top: 156px;
+
+
+
+/* Icon */
+
+position: absolute;
+left: 8.33%;
+right: 8.33%;
+top: 8.31%;
+bottom: 8.36%;
+
+border: 4px solid #FF8D28;
+
+
+/* Your order is confirmed */
+
+position: absolute;
+width: 253px;
+height: 27px;
+left: 74px;
+top: 278px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 700;
+font-size: 22px;
+line-height: 27px;
+/* identical to box height */
+
+color: #000000;
+
+
+
+/* Thank You! */
+
+position: absolute;
+width: 176px;
+height: 39px;
+left: 113px;
+top: 222px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 700;
+font-size: 32px;
+line-height: 39px;
+/* identical to box height */
+
+color: #000000;
+
+
+
+/* Rectangle 21 */
+
+position: absolute;
+width: 402px;
+height: 567px;
+left: 0px;
+top: 346px;
+
+background: #FFFFFF;
+
+
+/* xxxx-xxxx-5246 */
+
+position: absolute;
+width: 129px;
+height: 19px;
+left: 253px;
+top: 586px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 700;
+font-size: 16px;
+line-height: 19px;
+
+color: rgba(0, 0, 0, 0.46);
+
+
+
+/* Your Order ID */
+
+position: absolute;
+width: 131px;
+height: 24px;
+left: 11px;
+top: 382px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 700;
+font-size: 20px;
+line-height: 24px;
+
+color: #000000;
+
+
+
+/* 0004512546 */
+
+position: absolute;
+width: 104px;
+height: 19px;
+left: 262px;
+top: 382px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 700;
+font-size: 16px;
+line-height: 19px;
+
+color: rgba(0, 0, 0, 0.46);
+
+
+
+/* Your Order Amount */
+
+position: absolute;
+width: 189px;
+height: 24px;
+left: 11px;
+top: 452px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 700;
+font-size: 20px;
+line-height: 24px;
+
+color: #000000;
+
+
+
+/* $335.00 */
+
+position: absolute;
+width: 68px;
+height: 19px;
+left: 284px;
+top: 452px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 700;
+font-size: 16px;
+line-height: 19px;
+
+color: rgba(0, 0, 0, 0.46);
+
+
+
+/* Line 6 */
+
+position: absolute;
+width: 402px;
+height: 0px;
+left: 0px;
+top: 493.5px;
+
+border: 1px solid rgba(0, 0, 0, 0.3);
+
+
+/* Order Detail */
+
+position: absolute;
+width: 118px;
+height: 24px;
+left: 11px;
+top: 502px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 700;
+font-size: 20px;
+line-height: 24px;
+
+color: #000000;
+
+
+
+/* Classic burger combo (with fries) and a brownie */
+
+position: absolute;
+width: 352px;
+height: 18px;
+left: 11px;
+top: 534px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 700;
+font-size: 15px;
+line-height: 18px;
+
+color: rgba(0, 0, 0, 0.46);
+
+
+
+/* Payment Method */
+
+position: absolute;
+width: 167px;
+height: 24px;
+left: 10px;
+top: 586px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 700;
+font-size: 20px;
+line-height: 24px;
+
+color: #000000;
+
+
+
+/* Rectangle 22 */
+
+position: absolute;
+width: 322px;
+height: 53px;
+left: 40px;
+top: 706px;
+
+background: #BF6A02;
+border-radius: 30px;
+
+
+/* Track Order */
+
+position: absolute;
+width: 253px;
+height: 42px;
+left: 74px;
+top: 711px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 23px;
+line-height: 28px;
+display: flex;
+align-items: center;
+text-align: center;
+
+color: #FFFFFF;
+
+
+
+/* Rectangle 23 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 322px;
+height: 53px;
+left: 51px;
+top: 785px;
+
+background: #FFFFFF;
+border: 2px solid #000000;
+border-radius: 30px;
+
+
+/* Back to Menu */
+
+position: absolute;
+width: 149px;
+height: 28px;
+left: 126px;
+top: 797px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 23px;
+line-height: 28px;
+/* identical to box height */
+display: flex;
+align-items: center;
+text-align: center;
+
+color: #000000;
+
+
+
+/* image 1 */
+
+position: absolute;
+width: 223px;
+height: 66px;
+left: 11px;
+top: 64px;
+
+background: url bg_removal [Background removed]png;
+
+
+/* User
+
+Keywords: person, account
+*/
+
+position: absolute;
+width: 59px;
+height: 59px;
+left: 318px;
+top: 71px;
+
+
+
+/* Icon */
+
+position: absolute;
+left: 16.67%;
+right: 16.67%;
+top: 12.5%;
+bottom: 12.5%;
+
+border: 4px solid #1E1E1E;
+
+
+/* Omar Waleed - 19002238 */
+
+position: absolute;
+width: 146px;
+height: 15px;
+left: 118px;
+top: 53px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 12px;
+line-height: 15px;
+/* identical to box height */
+
+color: #000000;
+
+
+
+/* Line 7 */
+
+position: absolute;
+width: 402px;
+height: 0px;
+left: 0px;
+top: 569px;
+
+border: 1px solid rgba(0, 0, 0, 0.3);
+transform: rotate(-0.14deg);
+
+
+/* Line 5 */
+
+position: absolute;
+width: 402px;
+height: 0px;
+left: 0px;
+top: 428px;
+
+border: 1px solid rgba(0, 0, 0, 0.3);
+
+
+/* Line 8 */
+
+position: absolute;
+width: 402px;
+height: 0px;
+left: 0px;
+top: 628px;
+
+border: 1px solid rgba(0, 0, 0, 0.3);
+transform: rotate(0.14deg);
+
+
+/* Arrow left */
+
+position: absolute;
+width: 30px;
+height: 30px;
+left: 4467px;
+top: 513px;
+
+
+
+/* Icon */
+
+position: absolute;
+left: 20.83%;
+right: 20.83%;
+top: 20.83%;
+bottom: 20.83%;
+
+border: 1.6px solid #1E1E1E;
+
+}
+.btn-primary {
+  display: inline-block;
+  padding: 12px 24px;
+  background-color: #ff5a00;
+  color: #ffffff;
+  text-decoration: none; /* Removes link underline */
+  border-radius: 8px;
+  font-weight: 600;
+  transition: background-color 0.2s ease;
+}
+
+.btn-primary:hover {
+  background-color: #e04f00;
+}
