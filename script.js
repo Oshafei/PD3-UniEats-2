@@ -39,32 +39,3 @@ document.addEventListener('DOMContentLoaded', () => {
     }, 60000); // 60,000 ms = 1 minute
   }
 });
-const endpoint = './menu.json';
-fetch(endpoint)
-  .then(response => {
-    if (!response.ok) {
-      throw new Error('Network response was not ok');
-    }
-    return response.json(); // Convert response stream to JSON
-  })
-  .then(data => {
-    // 3. Select the HTML container element
-    const container = document.getElementById('menu-container');
-    
-    // 4. Clear existing content
-    container.innerHTML = '';
-
-    // 5. Loop through the JSON items and create dynamic HTML
-    data.forEach(item => {
-      container.innerHTML += `
-        <div class="card" style="border: 1px solid #e2e8f0; padding: 16px; margin-bottom: 12px; border-radius: 8px;">
-          <h3 style="color: #ff5a00;">${item.name}</h3>
-          <p><strong>Price:</strong> EGP ${item.price}</p>
-          <p><strong>Prep Time:</strong> ${item.prep_time}</p>
-        </div>
-      `;
-    });
-  })
-  .catch(error => {
-    console.error('Error fetching data:', error);
-  });
