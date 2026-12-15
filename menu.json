@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "name": "The Classic burger",
+    "price": 185,
+    "prep_time": "15 mins",
+    "category": "Burgers"
+  },
+  {
+    "id": 2,
+    "name": "Brownies",
+    "price": 105,
+    "prep_time": "12 mins",
+    "category": "Desserts"
+  }
+]
